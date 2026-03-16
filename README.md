@@ -16,7 +16,7 @@ npm install
 ```
 npm run dev
 ```
-Open [http://localhost:3000](http://localhost:3000). Pick a language course from the sidebar and start chatting. Try sending a message with the word "spam" to see content filtering in action.
+Open [http://localhost:3000](http://localhost:3000). Pick a language course from the sidebar and start chatting. Try typing a word like "spam" to see content filtering in action.
 
 ### The Core Team
 
