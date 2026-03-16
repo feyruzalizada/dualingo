@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Duolingo Classroom Chat",
+  title: "Duolingo — Classroom Chat",
   description: "Type-safe classroom chat for language learners",
 };
 
