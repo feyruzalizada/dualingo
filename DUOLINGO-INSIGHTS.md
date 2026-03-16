@@ -25,3 +25,4 @@ Class-based `ErrorBoundary` is still the only way to catch render errors in Reac
 The trickiest part was making `MessageItem` fully generic. Getting TypeScript to accept `Message<T>` as a prop while keeping the component reusable required understanding how generic constraints flow through component props.
 
 Syncing the Zod `languageSchema` enum with the `Language` union type was also something to get right — using `z.infer<typeof languageSchema>` as the source of truth avoids having two separate lists to keep in sync.
+
