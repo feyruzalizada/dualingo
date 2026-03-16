@@ -16,3 +16,5 @@ export function filterContent(text: string): FilterResult {
 
   return { passed: true, cleaned: text };
 }
+
+export const blockedCount = blocked.length;
