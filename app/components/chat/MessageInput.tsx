@@ -34,7 +34,7 @@ export function MessageInput({ language, onSend, sending }: Props) {
         <div className="flex-1">
           <input
             {...register("text")}
-            placeholder={`Message ${language} classroom...`}
+            placeholder={`Write a message in ${language}...`}
             className="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-sm outline-none focus:border-green-400 transition"
             autoComplete="off"
           />
